@@ -1,40 +1,20 @@
-<img src="assets/medal.svg" width="100%" alt="Uzair Amir, software engineer. An engraved gold medal whose outer ring is drawn from weekly GitHub contributions since 1 July 2024.">
+<img src="assets/medal.svg" width="100%" alt="Uzair Amir, software engineer. An engraved gold medal: gold medalist, COMSATS University Islamabad. Its outer ring is drawn from GitHub activity since 1 July 2024.">
 
-<sub>The medal's outer ring is my real GitHub activity. One turn runs from 1 July 2024, my first day as a professional engineer, to December 2026. Where the gold swells, I shipped more. Most of that work is in private repositories.</sub>
+<p align="center"><b>I build the part of AI products you never see, and keep it running.</b><br>
+<sub>That gold ring is my real GitHub activity, from my first day at work in July 2024 to December 2026. It swells where I shipped more.</sub></p>
 
-## What I do
+<img src="assets/seals.svg" width="100%" alt="What I work on. AI: images and audio through live models. Billing: credits, plans and payouts. Speed: slow APIs made quick. Privacy: audit trails and clean logs. Releases: tested, migrated, automated.">
 
-I build and run backends for AI products. For the past year and a half that has mostly meant a healthcare platform, from the database up to the release.
+<h3 align="center">My day job is private. These notes are yours to open.</h3>
 
-| | |
-|:--|:--|
-| **AI in production** | Pipelines that send images and audio to AI models, survive late or repeated results, and put a person in charge of the final call |
-| **Billing** | Subscriptions, usage credits, coupons and payouts on Stripe, built so a retry never charges twice |
-| **Speed** | Tracking down slow endpoints and cutting their database work without changing what clients receive |
-| **Privacy** | Access control, audit trails and logs that hold no patient data |
-| **Releases** | Tests, database migrations and deployments across several environments, with tools I wrote to automate the repetitive parts |
+<p align="center">
+<a href="https://github.com/uzair-amir/downtime-agent"><img src="assets/note-downtime.svg" width="49%" alt="Downtime Agent: when an API goes down, it reads the logs and tells Slack what broke."></a>
+<a href="https://github.com/uzair-amir/Async-FastAPI-Redis-Celery-Flower-master"><img src="assets/note-queue.svg" width="49%" alt="Async Task Queue: background jobs with live status, autoscaling on Kubernetes."></a>
+<a href="https://github.com/uzair-amir/SnapShop-Django"><img src="assets/note-snapshop.svg" width="49%" alt="SnapShop: snap a product or its barcode, then compare prices across stores."></a>
+<a href="https://github.com/uzair-amir/be-aibot-healthcare-FastAPI"><img src="assets/note-healthbot.svg" width="49%" alt="AI Health Bot: a GPT assistant with doctor appointments and reminders."></a>
+<a href="https://github.com/uzair-amir/leavet-site"><img src="assets/note-leavet.svg" width="99%" alt="Leavet: a privacy-first Android app. My own project, and that's all I'm saying for now."></a>
+</p>
 
-## Things you can open
+<p align="center">Python · FastAPI · Django · Celery · MySQL · Redis · AWS · Docker · Kotlin</p>
 
-- **[downtime-agent](https://github.com/uzair-amir/downtime-agent)** reads the logs when an API goes down and posts the likely root cause to Slack.
-- **[Async-FastAPI-Redis-Celery-Flower](https://github.com/uzair-amir/Async-FastAPI-Redis-Celery-Flower-master)** is a working task queue with live status over WebSockets and autoscaling on Kubernetes.
-- **[SnapShop](https://github.com/uzair-amir/SnapShop-Django)** finds a product from text, a barcode or a photo, then compares prices across stores.
-- **[AI healthcare bot](https://github.com/uzair-amir/be-aibot-healthcare-FastAPI)** combines a GPT assistant for patients with appointments and reminders. The [frontend](https://github.com/uzair-amir/fe-aibot-healthcare-FastAPI) is separate.
-
-**On my own time:** I'm building [Leavet](https://github.com/uzair-amir/leavet-site), a privacy-first Android app in Kotlin.
-
-## Tools I reach for
-
-**Backend** Python, FastAPI, Django, Celery, SQLAlchemy<br>
-**Data** MySQL, Redis<br>
-**AI and vision** OpenAI, Claude, YOLO, OpenCV<br>
-**Cloud** AWS, Docker, GitHub Actions, Kubernetes<br>
-**Also** React, TypeScript, Kotlin
-
-## Education
-
-**BS Computer Science**, COMSATS University Islamabad. Awarded the **gold medal** for academic performance.
-
-## Say hello
-
-[LinkedIn](https://linkedin.com/in/uzair-amir-65aa04248) · [uzaircheema2002@gmail.com](mailto:uzaircheema2002@gmail.com)
+<p align="center"><b><a href="https://linkedin.com/in/uzair-amir-65aa04248">LinkedIn</a></b> &nbsp;·&nbsp; <b><a href="mailto:uzaircheema2002@gmail.com">uzaircheema2002@gmail.com</a></b></p>
