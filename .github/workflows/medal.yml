@@ -1,0 +1,33 @@
+name: Redraw the medal
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"   # Mondays 03:17 UTC, 08:17 in Pakistan
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: medal
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the fonts and fontTools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-urw-base35 fontconfig python3-fonttools
+      - name: Draw
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: /usr/bin/python3 tools/medal.py
+      - name: Save it if it changed
+        run: |
+          git diff --quiet -- assets/medal.svg && { echo "no change"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Redraw the medal" -- assets/medal.svg
+          git push

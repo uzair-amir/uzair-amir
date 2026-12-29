@@ -1,7 +1,7 @@
 <img src="assets/medal.svg" width="100%" alt="Uzair Amir, software engineer. An engraved gold medal: gold medalist, COMSATS University Islamabad. Its outer ring is drawn from GitHub activity since 1 July 2024.">
 
 <p align="center"><b>I build the part of AI products you never see, and keep it running.</b><br>
-<sub>That gold ring is my real GitHub activity, from my first day at work in July 2024 to December 2026. It swells where I shipped more.</sub></p>
+<sub>That gold ring is my real GitHub activity, starting on my first day at work in July 2024 and redrawn every week. It swells where I shipped more.</sub></p>
 
 <img src="assets/seals.svg" width="100%" alt="What I work on. AI: images and audio through live models. Billing: credits, plans and payouts. Speed: slow APIs made quick. Privacy: audit trails and clean logs. Releases: tested, migrated, automated.">
 
