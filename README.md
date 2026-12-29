@@ -12,7 +12,7 @@
 <a href="https://github.com/uzair-amir/Async-FastAPI-Redis-Celery-Flower-master"><img src="assets/note-queue.svg" width="49%" alt="Async Task Queue: background jobs with live status, autoscaling on Kubernetes."></a>
 <a href="https://github.com/uzair-amir/SnapShop-Django"><img src="assets/note-snapshop.svg" width="49%" alt="SnapShop: snap a product or its barcode, then compare prices across stores."></a>
 <a href="https://github.com/uzair-amir/be-aibot-healthcare-FastAPI"><img src="assets/note-healthbot.svg" width="49%" alt="AI Health Bot: a GPT assistant with doctor appointments and reminders."></a>
-<a href="https://github.com/uzair-amir/leavet-site"><img src="assets/note-leavet.svg" width="99%" alt="Leavet: a privacy-first Android app. My own project, and that's all I'm saying for now."></a>
+<a href="https://github.com/uzair-amir/leavet-site"><img src="assets/note-leavet.svg" width="99%" alt="Leavet, my own Android app in Kotlin: leave a habit behind, one day at a time. Answer one question each evening and watch a small grove grow with every good day. It all stays on your phone, encrypted."></a>
 </p>
 
 <p align="center">Python · FastAPI · Django · Celery · MySQL · Redis · AWS · Docker · Kotlin</p>
